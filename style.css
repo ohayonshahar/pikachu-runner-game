@@ -1,0 +1,49 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  overflow: hidden; /* מונע פסי גלילה */
+  background: #ADD8E6; /* צבע רקע תכלת בהיר יותר */
+  font-family: sans-serif;
+  display: flex; /* כדי למרכז את האלמנטים */
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  min-height: 100vh;
+}
+h1 {
+  text-align: center;
+  color: #333;
+}
+canvas {
+  display: block;
+  background: #A0D2EB; /* צבע רקע לקנבס - תכלת מעט כהה יותר */
+  border: 1px solid black; /* מסגרת שחורה לקנבס */
+}
+/* הסתרת הכפתורים של השליטה המובנית שהייתה בקוד הקודם */
+#controls {
+    display: none;
+}
+/* סגנון לכפתורי השליטה למובייל */
+#mobile-controls {
+    margin-top: 10px;
+    display: none; /* נסתר כברירת מחדל */
+    justify-content: center;
+    gap: 20px;
+}
+.control-button {
+    padding: 15px 30px;
+    font-size: 20px;
+    cursor: pointer;
+    border: 2px solid #333;
+    border-radius: 10px;
+    background-color: #ffde33; /* צהוב של פיקאצ'ו */
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+}
+/* מציג את הכפתורים רק במסכים קטנים (מכשירים ניידים) */
+@media (max-width: 768px) {
+    #mobile-controls {
+        display: flex; /* מציג את הכפתורים במסכים קטנים */
+    }
+}
